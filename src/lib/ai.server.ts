@@ -54,17 +54,38 @@ export async function aiJSON<T>(opts: {
   }
   contents.push({ role: "user", parts: opts.content.map(toPart) });
 
-  // Stream so long generations keep the connection alive.
-  const res = await fetch(`${GEMINI_BASE}/models/${MODEL}:streamGenerateContent?alt=sse`, {
+// Stream so long generations keep the connection alive.
+// Retry temporary Gemini 503 errors with exponential backoff.
+let res: Response | undefined;
+
+for (let attempt = 0; attempt < 3; attempt++) {
+  res = await fetch(`${GEMINI_BASE}/models/${MODEL}:streamGenerateContent?alt=sse`, {
     method: "POST",
-    headers: { "x-goog-api-key": key, "Content-Type": "application/json" },
+    headers: {
+      "x-goog-api-key": key,
+      "Content-Type": "application/json",
+    },
     body: JSON.stringify({
       systemInstruction: { parts: [{ text: opts.system }] },
       contents,
-      generationConfig: { responseMimeType: "application/json", responseJsonSchema: opts.schema },
+      generationConfig: {
+        responseMimeType: "application/json",
+        responseJsonSchema: opts.schema,
+      },
     }),
   });
 
+  if (res.status !== 503 || attempt === 2) break;
+
+  console.warn(`Gemini overloaded. Retry attempt ${attempt + 1}/2`);
+
+  await new Promise(resolve =>
+    setTimeout(resolve, 1000 * Math.pow(2, attempt))
+  );
+}
+if (!res) {
+  throw new AIError("The AI service did not return a response.", 502);
+}
   if (!res.ok || !res.body) {
     const body = await res.text();
     let message = "The AI service had a problem. Please try again in a moment.";

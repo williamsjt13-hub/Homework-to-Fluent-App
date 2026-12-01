@@ -1,0 +1,442 @@
+[
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/005fb761-0d5f-415d-85e7-e60c0ac66199/1-f4852a39-5ee3-4079-a2b8-d7b9a208381f-UNIT_8_-_Pret._imperfecto.docx.txt",
+    "bytes": 517,
+    "mimeType": "text/plain;charset=utf-8",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "005fb761-0d5f-415d-85e7-e60c0ac66199"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/005fb761-0d5f-415d-85e7-e60c0ac66199/originals/6fddf194-5e86-46d0-8635-b3c732832337-UNIT_8_-_Pret._imperfecto.docx",
+    "bytes": 8143858,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "005fb761-0d5f-415d-85e7-e60c0ac66199"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/1a2cb6c4-4132-4cee-87cb-69321be34dfc/1-df44e6dc-6b81-4727-960b-842ccabe72ef-IMG_9083.jpg",
+    "bytes": 275470,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "1a2cb6c4-4132-4cee-87cb-69321be34dfc"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/1a2cb6c4-4132-4cee-87cb-69321be34dfc/2-ac42f8c1-cf43-49c0-b2e3-e5967b497659-IMG_9082.jpg",
+    "bytes": 153137,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "1a2cb6c4-4132-4cee-87cb-69321be34dfc"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/1a2cb6c4-4132-4cee-87cb-69321be34dfc/3-96b0621c-b7f6-42fa-9945-b2e01fc59a93-IMG_9081.jpg",
+    "bytes": 456029,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "1a2cb6c4-4132-4cee-87cb-69321be34dfc"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/1a2cb6c4-4132-4cee-87cb-69321be34dfc/4-09e51305-03c1-48ff-952a-0463cc732c45-IMG_9080.jpg",
+    "bytes": 620552,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "1a2cb6c4-4132-4cee-87cb-69321be34dfc"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/1a2cb6c4-4132-4cee-87cb-69321be34dfc/5-7977efe4-1a57-4e45-9e15-bdfcdc573882-IMG_9079.jpg",
+    "bytes": 303526,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "1a2cb6c4-4132-4cee-87cb-69321be34dfc"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/1a2cb6c4-4132-4cee-87cb-69321be34dfc/6-c070fd49-dc96-454e-b3ac-2d6106ff6653-IMG_9078.jpg",
+    "bytes": 170928,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "1a2cb6c4-4132-4cee-87cb-69321be34dfc"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/1a2cb6c4-4132-4cee-87cb-69321be34dfc/7-28ce6c84-dc8b-4276-b821-7d78949ded6e-IMG_9077.jpg",
+    "bytes": 504154,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "1a2cb6c4-4132-4cee-87cb-69321be34dfc"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/1-202aef4b-964b-4b8b-a753-2aa62e466b1d-image.jpg",
+    "bytes": 1111502,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/10-88ab466e-301c-47bd-846a-7ea9cc24525c-image.jpg",
+    "bytes": 1169325,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/11-b05352ff-b893-4dcb-8cf1-e04031e6ca0d-image.jpg",
+    "bytes": 1180458,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/12-454959ff-f18d-49b0-84c7-874c98b9c764-image.jpg",
+    "bytes": 1124075,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/2-0682ba16-5fa6-444d-b4d1-3fda8556be41-image.jpg",
+    "bytes": 838788,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/3-2a5bb769-8a75-43a8-9d0c-6cf43b321f2f-image.jpg",
+    "bytes": 721908,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/4-74f624ae-7456-4b0f-a2ba-2d6c5e01b272-image.jpg",
+    "bytes": 704939,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/5-1e7d8229-32da-4b84-beee-8a79721ab23e-image.jpg",
+    "bytes": 984979,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/6-0b444b15-66de-409f-bdbb-8cea3879bec1-image.jpg",
+    "bytes": 1163155,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/7-17b4f7d1-1994-4b59-bb70-b8b62526f1e9-image.jpg",
+    "bytes": 1174646,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/8-846ced4a-9bda-4e97-9501-affa22cadbe8-image.jpg",
+    "bytes": 1190507,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/7a1fce72-e3ab-465b-9669-c2146532ba5b/9-ceaad731-489b-4dc9-9dc4-18c610a3af6d-image.jpg",
+    "bytes": 1041312,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "7a1fce72-e3ab-465b-9669-c2146532ba5b"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/adf6eaba-b201-44c8-a2dd-752c29cb3b84/1-73258d6c-f05c-4c2d-b8ad-e416ca0f09dc-EXTRA_POR_PARA.docx.txt",
+    "bytes": 25,
+    "mimeType": "text/plain;charset=utf-8",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "adf6eaba-b201-44c8-a2dd-752c29cb3b84"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/adf6eaba-b201-44c8-a2dd-752c29cb3b84/originals/806b8968-b37e-4e3a-9628-2aa10b542a94-EXTRA_POR_PARA.docx",
+    "bytes": 118440,
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "adf6eaba-b201-44c8-a2dd-752c29cb3b84"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/e4b29072-0735-45e5-915e-402c3656f113/1-436e965b-7cca-4b46-a928-70eb18bde321-image.jpg",
+    "bytes": 851897,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "e4b29072-0735-45e5-915e-402c3656f113"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/e4b29072-0735-45e5-915e-402c3656f113/10-4540c4ad-1d22-4a17-b496-0b687283de75-image.jpg",
+    "bytes": 583539,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "e4b29072-0735-45e5-915e-402c3656f113"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/e4b29072-0735-45e5-915e-402c3656f113/2-80084ed6-3f69-4fce-9492-6b152688f535-image.jpg",
+    "bytes": 696160,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "e4b29072-0735-45e5-915e-402c3656f113"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/e4b29072-0735-45e5-915e-402c3656f113/3-369fd752-c5fe-4658-9a93-3913137b4e0a-image.jpg",
+    "bytes": 688610,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "e4b29072-0735-45e5-915e-402c3656f113"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/e4b29072-0735-45e5-915e-402c3656f113/4-07396e4f-9fc0-4fbd-af46-45d0abafcadc-image.jpg",
+    "bytes": 667285,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "e4b29072-0735-45e5-915e-402c3656f113"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/e4b29072-0735-45e5-915e-402c3656f113/5-6f2c5cf0-7653-47e0-97d5-8df1d661ba84-image.jpg",
+    "bytes": 632490,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "e4b29072-0735-45e5-915e-402c3656f113"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/e4b29072-0735-45e5-915e-402c3656f113/6-c02e09dd-4b97-44f7-9406-4955db19efa6-image.jpg",
+    "bytes": 661888,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "e4b29072-0735-45e5-915e-402c3656f113"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/e4b29072-0735-45e5-915e-402c3656f113/7-fd989800-554e-4b4b-ab20-2869c39585f4-image.jpg",
+    "bytes": 696240,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "e4b29072-0735-45e5-915e-402c3656f113"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/e4b29072-0735-45e5-915e-402c3656f113/8-b4465e14-5b10-49ee-9740-e61c1314d659-image.jpg",
+    "bytes": 755065,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "e4b29072-0735-45e5-915e-402c3656f113"
+  },
+  {
+    "bucket": "homework",
+    "path": "2fed4b24-593a-4bb7-8518-f0c6e2658811/e4b29072-0735-45e5-915e-402c3656f113/9-7c41798b-16f8-48e6-a24a-252af1bb34db-image.jpg",
+    "bytes": 693892,
+    "mimeType": "image/jpeg",
+    "user_id": "2fed4b24-593a-4bb7-8518-f0c6e2658811",
+    "lesson_id": "e4b29072-0735-45e5-915e-402c3656f113"
+  },
+  {
+    "bucket": "homework",
+    "path": "d57f8e0c-4708-4345-a7dc-48f701807dbd/dcab1f4d-1ddf-4ec4-8873-c0639c29b681/1-756bdd4c-c07e-429f-adaf-c9b90c3a4a48-image.jpg",
+    "bytes": 758946,
+    "mimeType": "image/jpeg",
+    "user_id": "d57f8e0c-4708-4345-a7dc-48f701807dbd",
+    "lesson_id": "dcab1f4d-1ddf-4ec4-8873-c0639c29b681"
+  },
+  {
+    "bucket": "homework",
+    "path": "d57f8e0c-4708-4345-a7dc-48f701807dbd/dcab1f4d-1ddf-4ec4-8873-c0639c29b681/10-9ed0a3dc-4d9f-46dc-81bc-a78671208ee3-image.jpg",
+    "bytes": 559056,
+    "mimeType": "image/jpeg",
+    "user_id": "d57f8e0c-4708-4345-a7dc-48f701807dbd",
+    "lesson_id": "dcab1f4d-1ddf-4ec4-8873-c0639c29b681"
+  },
+  {
+    "bucket": "homework",
+    "path": "d57f8e0c-4708-4345-a7dc-48f701807dbd/dcab1f4d-1ddf-4ec4-8873-c0639c29b681/2-9e068462-dfa5-40bf-b94e-d38bdeef8266-image.jpg",
+    "bytes": 660874,
+    "mimeType": "image/jpeg",
+    "user_id": "d57f8e0c-4708-4345-a7dc-48f701807dbd",
+    "lesson_id": "dcab1f4d-1ddf-4ec4-8873-c0639c29b681"
+  },
+  {
+    "bucket": "homework",
+    "path": "d57f8e0c-4708-4345-a7dc-48f701807dbd/dcab1f4d-1ddf-4ec4-8873-c0639c29b681/3-f9793206-ce32-4181-88b9-3c23b55c4913-image.jpg",
+    "bytes": 616466,
+    "mimeType": "image/jpeg",
+    "user_id": "d57f8e0c-4708-4345-a7dc-48f701807dbd",
+    "lesson_id": "dcab1f4d-1ddf-4ec4-8873-c0639c29b681"
+  },
+  {
+    "bucket": "homework",
+    "path": "d57f8e0c-4708-4345-a7dc-48f701807dbd/dcab1f4d-1ddf-4ec4-8873-c0639c29b681/4-d0567198-9c1b-4804-b665-e10362d21c99-image.jpg",
+    "bytes": 585597,
+    "mimeType": "image/jpeg",
+    "user_id": "d57f8e0c-4708-4345-a7dc-48f701807dbd",
+    "lesson_id": "dcab1f4d-1ddf-4ec4-8873-c0639c29b681"
+  },
+  {
+    "bucket": "homework",
+    "path": "d57f8e0c-4708-4345-a7dc-48f701807dbd/dcab1f4d-1ddf-4ec4-8873-c0639c29b681/5-02a523a4-1983-48c2-9f75-ac63f9074fed-image.jpg",
+    "bytes": 613076,
+    "mimeType": "image/jpeg",
+    "user_id": "d57f8e0c-4708-4345-a7dc-48f701807dbd",
+    "lesson_id": "dcab1f4d-1ddf-4ec4-8873-c0639c29b681"
+  },
+  {
+    "bucket": "homework",
+    "path": "d57f8e0c-4708-4345-a7dc-48f701807dbd/dcab1f4d-1ddf-4ec4-8873-c0639c29b681/6-cfb74070-eaa3-46e2-ac83-5d2d8deee74e-image.jpg",
+    "bytes": 601938,
+    "mimeType": "image/jpeg",
+    "user_id": "d57f8e0c-4708-4345-a7dc-48f701807dbd",
+    "lesson_id": "dcab1f4d-1ddf-4ec4-8873-c0639c29b681"
+  },
+  {
+    "bucket": "homework",
+    "path": "d57f8e0c-4708-4345-a7dc-48f701807dbd/dcab1f4d-1ddf-4ec4-8873-c0639c29b681/7-15468b98-2bd3-4118-bc48-546ad46b5231-image.jpg",
+    "bytes": 634599,
+    "mimeType": "image/jpeg",
+    "user_id": "d57f8e0c-4708-4345-a7dc-48f701807dbd",
+    "lesson_id": "dcab1f4d-1ddf-4ec4-8873-c0639c29b681"
+  },
+  {
+    "bucket": "homework",
+    "path": "d57f8e0c-4708-4345-a7dc-48f701807dbd/dcab1f4d-1ddf-4ec4-8873-c0639c29b681/8-c6bc8092-8b7a-4b91-aa70-f2298d43c0dc-image.jpg",
+    "bytes": 691623,
+    "mimeType": "image/jpeg",
+    "user_id": "d57f8e0c-4708-4345-a7dc-48f701807dbd",
+    "lesson_id": "dcab1f4d-1ddf-4ec4-8873-c0639c29b681"
+  },
+  {
+    "bucket": "homework",
+    "path": "d57f8e0c-4708-4345-a7dc-48f701807dbd/dcab1f4d-1ddf-4ec4-8873-c0639c29b681/9-a683654c-6715-40d0-a730-f7f22392cb38-image.jpg",
+    "bytes": 610276,
+    "mimeType": "image/jpeg",
+    "user_id": "d57f8e0c-4708-4345-a7dc-48f701807dbd",
+    "lesson_id": "dcab1f4d-1ddf-4ec4-8873-c0639c29b681"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/1-a1fdb578-89e0-4577-85aa-161cc7bc21ff-WhatsApp_Image_2026-11-04_at_13.29.21__1_.jpg",
+    "bytes": 206844,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/10-43a9301b-5231-40b5-a502-e92043f06f66-WhatsApp_Image_2026-11-04_at_13.29.22__7_.jpg",
+    "bytes": 275178,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/11-c5579dca-7c8a-46a9-894d-95b26f917a4e-WhatsApp_Image_2026-11-04_at_13.29.22.jpg",
+    "bytes": 232355,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/12-cf245a56-c30e-451e-af73-be567646ea9a-WhatsApp_Image_2026-11-04_at_13.29.21.jpg",
+    "bytes": 204505,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/2-c0a9be84-027e-4ea9-96db-a6e81683c580-WhatsApp_Image_2026-11-04_at_13.29.21__2_.jpg",
+    "bytes": 264011,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/3-134dfd1f-a76a-4be3-9d56-ff69c5079144-WhatsApp_Image_2026-11-04_at_13.29.21__3_.jpg",
+    "bytes": 227401,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/4-7ee609c8-c37b-4c90-b812-eb9464d20359-WhatsApp_Image_2026-11-04_at_13.29.22__1_.jpg",
+    "bytes": 252694,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/5-0a1d269c-93f5-4af4-9267-fd36edd0c492-WhatsApp_Image_2026-11-04_at_13.29.22__2_.jpg",
+    "bytes": 220937,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/6-e5cd9726-35e0-432f-8917-0700a5cdc297-WhatsApp_Image_2026-11-04_at_13.29.22__3_.jpg",
+    "bytes": 218682,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/7-def9de78-e4b0-4ac6-ac39-038fa54425d2-WhatsApp_Image_2026-11-04_at_13.29.22__4_.jpg",
+    "bytes": 224770,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/8-b2d4d41f-3e58-4475-845d-6bc9b911a18e-WhatsApp_Image_2026-11-04_at_13.29.22__5_.jpg",
+    "bytes": 231090,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  },
+  {
+    "bucket": "homework",
+    "path": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f/9ff42b58-d706-4be2-9497-9c306db40c5e/9-f6837f91-966c-422e-841b-1a9e6e171dcb-WhatsApp_Image_2026-11-04_at_13.29.22__6_.jpg",
+    "bytes": 232243,
+    "mimeType": "image/jpeg",
+    "user_id": "e4f2d59b-c992-4999-aa6c-f37b0bc4090f",
+    "lesson_id": "9ff42b58-d706-4be2-9497-9c306db40c5e"
+  }
+]
